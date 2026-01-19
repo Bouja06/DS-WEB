@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Quiz Informatique</title>
+    <link rel="stylesheet" href="../Css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <script src="script.js"></script> </head>
+<body>
+    <header>
+        <nav>
+            <h1>Ismail Boujelben</h1>
+            <ul>
+                <li><a href="../index.html">Accueil</a></li>
+                <li><a href="parcours.html">Parcours</a></li>
+                <li><a href="competences.html">Compétences</a></li>
+                <li><a href="projets.html">Projets</a></li>
+                <li><a href="passions.html">Passions</a></li>
+                <li><a href="temoignage.html">Témoignage</a></li>
+                <li><a href="quiz.html" class="btn-quiz">Quiz</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h2>Testez vos connaissances</h2>
+        <div class="card">
+            <p>Répondez aux questions pour obtenir votre score.</p>
+            
+            <form name="quizForm" onsubmit="return verifierQuiz()">
+                
+                <div class="question">
+                    <tr>
+                    <p><strong>1. Que signifie HTML ?</strong></p>
+                    <label><input type="radio" name="q1" value="a" > Hyper Link Make Line</label><br>
+                    <label><input type="radio" name="q1" value="b"> Hyper Text Markup Language</label><br>
+                    <label><input type="radio" name="q1" value="c"> Home Tool Mark Language</label>
+                </div>
+
+                <div class="question">
+                    <p><strong>2. Quel langage gère le style ?</strong></p>
+                    <label><input type="radio" name="q2" value="a"> PHP</label><br>
+                    <label><input type="radio" name="q2" value="b"> CSS</label><br>
+                    <label><input type="radio" name="q2" value="c"> Java</label>
+                </div>
+
+                <div class="question">
+                    <p><strong>3. Laquelle est une mémoire volatile ?</strong></p>
+                    <label><input type="radio" name="q3" value="a"> Disque Dur</label><br>
+                    <label><input type="radio" name="q3" value="b"> Clé USB</label><br>
+                    <label><input type="radio" name="q3" value="c"> RAM</label>
+                </div>
+
+                <div class="question">
+                    <p><strong>4. Le port HTTP standard est :</strong></p>
+                    <label><input type="radio" name="q4" value="a"> 21</label><br>
+                    <label><input type="radio" name="q4" value="b"> 80</label><br>
+                    <label><input type="radio" name="q4" value="c"> 443</label>
+                </div>
+
+                <div class="question">
+                    <p><strong>5. SQL signifie :</strong></p>
+                    <label><input type="radio" name="q5" value="a"> Structured Query Language</label><br>
+                    <label><input type="radio" name="q5" value="b"> Strong Question List</label><br>
+                    <label><input type="radio" name="q5" value="c"> Simple Query Language</label>
+                </div>
+
+                <div class="question">
+                    <p><strong>6. Quel protocole est utilisé pour une navigation sécurisée ?</strong></p>
+                    <label><input type="radio" name="q6" value="a"> HTTP</label><br>
+                    <label><input type="radio" name="q6" value="b"> HTTPS</label><br>
+                    <label><input type="radio" name="q6" value="c"> FTP</label>
+                </div>
+
+                <div class="question">
+                    <p><strong>7. Quel système d'exploitation est open source ?</strong></p>
+                    <label><input type="radio" name="q7" value="a"> Windows</label><br>
+                    <label><input type="radio" name="q7" value="b"> Linux</label><br>
+                    <label><input type="radio" name="q7" value="c"> macOS</label>
+                </div>
+
+                <div class="question">
+                    <p><strong>8. À quoi sert un pare-feu (firewall) ?</strong></p>
+                    <label><input type="radio" name="q8" value="a"> Protéger le réseau des accès non autorisés</label><br>
+                    <label><input type="radio" name="q8" value="b"> Augmenter la vitesse du processeur</label><br>
+                    <label><input type="radio" name="q8" value="c"> Refroidir l'ordinateur</label>
+                </div>
+
+                <div class="question">
+                    <p><strong>9. Quel langage est exécuté directement dans le navigateur ?</strong></p>
+                    <label><input type="radio" name="q9" value="a"> Java</label><br>
+                    <label><input type="radio" name="q9" value="b"> C</label><br>
+                    <label><input type="radio" name="q9" value="c"> JavaScript</label>
+                </div>
+
+                <div class="question">
+                    <p><strong>10. Que signifie CPU ?</strong></p>
+                    <label><input type="radio" name="q10" value="a"> Central Processing Unit</label><br>
+                    <label><input type="radio" name="q10" value="b"> Computer Personal Unit</label><br>
+                    <label><input type="radio" name="q10" value="c"> Control Program User</label>
+                </div>
+
+                <div class="question">
+                    <p><strong>11. Quel outil est utilisé pour le versionnement de code ?</strong></p>
+                    <label><input type="radio" name="q11" value="a"> Git</label><br>
+                    <label><input type="radio" name="q11" value="b"> Photoshop</label><br>
+                    <label><input type="radio" name="q11" value="c"> Excel</label>
+                </div>
+            
+                <input type="submit" value="Voir mon résultat">
+                </tr>
+            </form>
+
+            <div id="zoneResultat" class="resultat-box"></div>
+        </div>
+    </div>
+    <footer>&copy; 2026 - Ismail Boujelben Étudiant IIT</footer>
+<script src="../JavaScript/script.js"></script>
+</body>
+</html>
